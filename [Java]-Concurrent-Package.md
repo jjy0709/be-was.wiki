@@ -45,7 +45,7 @@
 
 쓰레드 풀: 쓰레드를 그때그때 생성/종료하지 않고 미리 만들어 둔 뒤 재사용
 
-![image](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5996188a-150f-42cb-87e0-592e24191cb4/Untitled.png)
+![image](https://github.com/jjy0709/be-was/assets/48046928/542a7cc6-ada5-4b00-b5d2-a46bbadbbd4e)
 
 - Executor
     - 쓰레드 풀의 구현을 위한 인터페이스
