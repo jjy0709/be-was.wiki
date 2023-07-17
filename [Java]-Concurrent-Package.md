@@ -16,7 +16,7 @@
 
 **Java Thread Class**
 
-![image](http://s3-us-west-2.amazonaws.com/secure.notion-static.com/31107554-ebd9-4c58-a84d-2d2d647b0c7d/Untitled.png)
+![image](https://github.com/jjy0709/be-was/assets/48046928/4c0c240b-0a30-4cfa-9971-67cf9afba8aa)
 
 **Runnable과 Thread**
 
@@ -26,7 +26,7 @@
 - Runnable: run() 메소드 하나만을 갖는 함수형 인터페이스, 익명 객체 및 람다로도 사용 가능.
 - Thread: 별도의 클래스를 정의해야 함, 다른 클래스를 상속받을 수 없음, 더 많은 자원을 필요로 함.
 
-![image](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/09686313-1d4f-4d6a-b743-4376da289750/Untitled.png)
+![image](https://github.com/jjy0709/be-was/assets/48046928/1b8f2e6d-66be-4183-816b-1637eeaa7e9a)
 
 - Runnable과 Thread의 한계
     - 지나치게 저수준의 API에 의존 → 쓰레드를 직접 생성 종료?
