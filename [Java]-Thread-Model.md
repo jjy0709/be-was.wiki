@@ -50,19 +50,19 @@
 
 **참고문헌**
 
-[[[Java] Thread와 Runnable에 대한 이해 및 사용법](https://mangkyu.tistory.com/258)](https://mangkyu.tistory.com/258)
+[[Java] Thread와 Runnable에 대한 이해 및 사용법](https://mangkyu.tistory.com/258)
 
-[[[Java] Callable, Future 및 Executors, Executor, ExecutorService, ScheduledExecutorService에 대한 이해 및 사용법](https://mangkyu.tistory.com/259)](https://mangkyu.tistory.com/259)
+[[Java] Callable, Future 및 Executors, Executor, ExecutorService, ScheduledExecutorService에 대한 이해 및 사용법](https://mangkyu.tistory.com/259)
 
-[[[Java] CompletableFuture에 대한 이해 및 사용법](https://mangkyu.tistory.com/263)](https://mangkyu.tistory.com/263)
+[[Java] CompletableFuture에 대한 이해 및 사용법](https://mangkyu.tistory.com/263)
 
-[[Guide to the Fork/Join Framework in Java](https://www.baeldung.com/java-fork-join)](https://www.baeldung.com/java-fork-join)
+[Guide to the Fork/Join Framework in Java](https://www.baeldung.com/java-fork-join)
 
 ---
 
 **Java Thread Class**
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/31107554-ebd9-4c58-a84d-2d2d647b0c7d/Untitled.png)
+![image](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/31107554-ebd9-4c58-a84d-2d2d647b0c7d/Untitled.png)
 
 **Runnable과 Thread**
 
@@ -71,9 +71,9 @@
     - run()으로 호출: 별도의 쓰레드를 생성 X, 실행중인 쓰레드에서 메소드를 실행하는 것과 같다.
 - Runnable: run() 메소드 하나만을 갖는 함수형 인터페이스, 익명 객체 및 람다로도 사용 가능.
 - Thread: 별도의 클래스를 정의해야 함, 다른 클래스를 상속받을 수 없음, 더 많은 자원을 필요로 함.
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/09686313-1d4f-4d6a-b743-4376da289750/Untitled.png)
-    
+
+![image](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/09686313-1d4f-4d6a-b743-4376da289750/Untitled.png)
+
 - Runnable과 Thread의 한계
     - 지나치게 저수준의 API에 의존 → 쓰레드를 직접 생성 종료?
     - 값의 반환 불가, Runnable: cannot throw checked Exception
@@ -91,7 +91,7 @@
 
 쓰레드 풀: 쓰레드를 그때그때 생성/종료하지 않고 미리 만들어 둔 뒤 재사용
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5996188a-150f-42cb-87e0-592e24191cb4/Untitled.png)
+![image](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5996188a-150f-42cb-87e0-592e24191cb4/Untitled.png)
 
 - Executor
     - 쓰레드 풀의 구현을 위한 인터페이스
@@ -115,7 +115,7 @@
         - newCachedThreadPool: 필요할 때 필요한 만큼의 쓰레드를 생성, 이미 생성된 쓰레드가 있다면 재활용 가능
         - newScheduledThreadPool: 일정 시간 뒤 또는 주기적으로 실행되어야 하는 작업을 위한 쓰레드 풀 생성
         - newSingleThread(Scheduled)Executor: 1개의 쓰레드만을 갖는 쓰레드 풀 생성
-    
+
 
 **Fork/Join 및 RecursiveTask**
 
