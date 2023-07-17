@@ -16,7 +16,7 @@
 
 **Java Thread Class**
 
-![image](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/31107554-ebd9-4c58-a84d-2d2d647b0c7d/Untitled.png)
+![](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/31107554-ebd9-4c58-a84d-2d2d647b0c7d/Untitled.png)
 
 **Runnable과 Thread**
 
