@@ -1,4 +1,4 @@
-### Java Thread 변화
+## Java Thread 변화
 
 ---
 
@@ -14,11 +14,11 @@
 
 ---
 
-**Java Thread Class**
+### Java Thread Class
 
 ![image](https://github.com/jjy0709/be-was/assets/48046928/4c0c240b-0a30-4cfa-9971-67cf9afba8aa)
 
-**Runnable과 Thread**
+### Runnable과 Thread
 
 - 쓰레드 호출
     - start()로 호출: 새로운 쓰레드를 생성하여 task 실행
@@ -34,7 +34,7 @@
     - 매번 쓰레드 생성/종료 오버헤드 발생
     - 쓰레드 관리의 어려움
 
-**Callable과 Future 및 Executor, ExecutorService, Executors**
+### Callable과 Future 및 Executor, ExecutorService, Executors
 
 - Callable
     - 결과 반환 가능(제네릭을 사용), 예외 throw 가능, call() 메소드 하나만 가짐.
@@ -71,7 +71,7 @@
         - newSingleThread(Scheduled)Executor: 1개의 쓰레드만을 갖는 쓰레드 풀 생성
 
 
-**Fork/Join 및 RecursiveTask**
+### Fork/Join 및 RecursiveTask
 
 - 사용 가능한 모든 프로세서를 사용하여 병렬 처리 속도를 높이는 프레임워크
     - Fork: 작업을 비동기식으로 실행할 수 있을 만큼 단순해질 때까지 더 작은 독립 하위 작업으로 재귀적으로 나누는 것
@@ -86,7 +86,7 @@
 - join(): returns the result of the computation when it is done, allowing a task to wait for the completion of another one
 - RecursiveTask: subclass of ForkJoinTask(ForkJoinPool에서 실행되는 task의 기본 type) which returns a value, task 로직을 정의한 compute 메소드를 가지고 있다.
 
-**CompletableFuture**
+### CompletableFuture
 
 - Future의 단점 및 한계
     - 외부에서 완료시킬 수 없음. get의 타임아웃 설정으로만 완료 가능
@@ -109,3 +109,42 @@
     - 예외 처리
         - exeptionally: 발생한 에러를 받아서 예외 처리
         - handle, handleAsync: 결과값이나 에러를 받아서 처리 → 에러가 아닌 경우도 처리 가능
+
+---
+## Concurrent Package
+
+### Executors
+- ***Executor***: define custom thread-like subsystems(thread pools, asynchronous I/O, lightweight task frameworks)
+    - Executor에 따라 task는 새롭게 생성된 스레드나 이미 존재하는 스레드, 또는 스레드 calling execute에서 실행되고 순차적 또는 병렬적으로 처리된다.
+- ***ExecutorService***: more complete asynchronous task execution framework 제공
+    - 작업의 queuing & scheduling 관리
+    - Callable과 Runnable로 나타난 비동기적 실행을 정리하는 메소드 제공
+- ***Future***: 함수의 결과 return, 실행이 완료되었는지 알 수 있고 실행을 취소할 수 있다.
+- ***Executors***: 가장 흔한 Executor들의 팩토리 메소드와 그들을 사용하기 위한 메소드를 제공
+- ***ForkJoinPool***: ForkJoinTask과 그 subclass들을 진행하기 위한 Executor를 제공 -> 이 클래스들은 work-stealing scheduler를 사용하는데, 높은 throughput을 달성할 수 있다.
+
+### Queues
+- ConcurrentLinkedQueue, ConcurrentLinkedDeque: 효율적이고 확장가능한 thread-safe non-blocking queue
+- extended BlockingQueue interface: 가장 흔한 producer-consumer, messaging, parallel tasking, 연관된 concurrent design을 지원
+- TransferQueue: synchronous transfer method -> producer가 기다리는 consumer를 선택적으로 block
+
+### Timing
+- specify and control time-out based operations
+- most classes operations based on time-outs & indefinite waits
+- Time-out이 발생하자마자 바로 알 수 있도록 구현 with "best effort"
+- 시간이 지났다는 것이 탐지되어도 스레드 실행까지 얼마나 걸릴지는 알 수 없음
+
+### Synchronizers
+- Semaphore: classic concurrency tool
+- CountDownLatch: very simple, common utility for blocking until a given number of signals, events, or conditions hold.
+- CyclicBarrier: resettable multiway synchronization point, at parallel programming
+- Phaser: flexible form of barrier used to control phased computation
+- Exchanger: two threads to exchange objs at rendezvous point, in several pipeline
+
+### Concurrent Collections
+- ConcurrentHashMap: 많은 스레드가 접근하려 할 때 synchronized HashMap에 preferable
+- ConcurrentSkipListMap: TreeMap, CopyOnWriteArrayList: ArrayList
+- Concurrent prefix와 'synchronized' class?
+    - Concurrent: thread-safe, 하나의 실행 락에 의해 관리 X, ConcurrentHashMap을 예로 들면, 안전하게 여러 병렬 read/write를 허용한다.
+    - Synchronized class: 하나의 Lock을 통해 collection으로의 모든 접근을 막을 때는 useful
+
