@@ -1,8 +1,7 @@
 ### MIME type(= media type, Multipurpose Internet Mail Extensions)
 document, file, assortment of bytes의 특성과 포맷
-
-
-
+<br/>
+<br/> 
 ### Structure
 - 보통 type과 subtype으로 구성 -> slash(/)로 분리(no whitespace btw)
   <br/> `type/subtype`
