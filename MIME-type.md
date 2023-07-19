@@ -12,16 +12,19 @@ document, file, assortment of bytes의 특성과 포맷
   <br/> `type/subtype:parameter=value`
 <br/>
 <br/> 
+
 ### Types
 - discrete: single file & medium
 - multipart: document comprised of multiple component parts(have own individual MIME type) or encapsulate multiple files sent together in one transaction
 <br/>
 <br/> 
+
 ### Discrete types
 `application`
 - 다른 타입에 포함되지 않는 binary data; 어떤 방법으로 실행/해석되는 데이터 또는 사용하기 위해 특정한 application이나 application의 category가 필요한 이진 데이터
 - ex)'application/octet-stream', 'application/pdf' 등등
 <br/> 
+
 `audio`
 - 오디오나 음악 데이터
 - ex)'audio/mpeg'
