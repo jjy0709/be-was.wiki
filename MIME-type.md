@@ -79,5 +79,6 @@ document, file, assortment of bytes의 특성과 포맷
 
 <br/>
 참고문헌
+
 - [https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types)
 
