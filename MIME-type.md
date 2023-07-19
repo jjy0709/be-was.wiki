@@ -3,7 +3,7 @@ document, file, assortment of bytes의 특성과 포맷
 
 ### Structure
 - 보통 type과 subtype으로 구성 -> slash(/)로 분리(no whitespace btw)
-  `type/subtype`
+  <br/> `type/subtype`
 - type: general category, ex) video, text
 - subtype: exact kind of data, ex) text: plain, html, calendar
 - 항상 type & subtype 둘 다 가지고 있음
