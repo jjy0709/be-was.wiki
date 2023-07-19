@@ -15,6 +15,7 @@ document, file, assortment of bytes의 특성과 포맷
 `type/subtype:parameter=value`
 
 <br/>
+
 ### Types
 - discrete: single file & medium
 - multipart: document comprised of multiple component parts(have own individual MIME type) or encapsulate multiple files sent together in one transaction
