@@ -1,6 +1,8 @@
 ### MIME type(= media type, Multipurpose Internet Mail Extensions)
 document, file, assortment of bytes의 특성과 포맷
 
+
+
 ### Structure
 - 보통 type과 subtype으로 구성 -> slash(/)로 분리(no whitespace btw)
   <br/> `type/subtype`
@@ -8,11 +10,15 @@ document, file, assortment of bytes의 특성과 포맷
 - subtype: exact kind of data, ex) text: plain, html, calendar
 - 항상 type & subtype 둘 다 가지고 있음
 - parameter: optional, additional detail, ex) text: charset
-  `type/subtype:parameter=value`
+  <br/> `type/subtype:parameter=value`
+
+
 
 ### Types
 - discrete: single file & medium
 - multipart: document comprised of multiple component parts(have own individual MIME type) or encapsulate multiple files sent together in one transaction
+
+
 
 ### Discrete types
 `application`
